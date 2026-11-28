@@ -216,6 +216,13 @@ Joins:-
 
 --- 
 
+5. Full Outer Join
+<img width="966" height="760" alt="image" src="https://github.com/user-attachments/assets/1020dd04-fb56-4315-a8da-b79d0f28c4ff" />
+
+<img width="464" height="404" alt="image" src="https://github.com/user-attachments/assets/fc3936bb-2183-4d6e-9f29-6f4deeca62fb" />
+
+
+
 # Clustering vs Non-Clustring  ( Advanced Questions) 
 <img width="966" height="672" alt="image" src="https://github.com/user-attachments/assets/532a2eed-e47e-4711-b36a-336ac0fe054f" />
 
